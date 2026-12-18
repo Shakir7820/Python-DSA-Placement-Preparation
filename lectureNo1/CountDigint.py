@@ -29,3 +29,30 @@ class newSolution():
         return anslist
 
 
+# Question: Count Numbers Divisible by Their Last Digit
+# Given an integer array, count how many numbers are divisible by their last digit.
+
+class okThirdLast():
+    def DivisibleLastDigit(self, lastnumber: list[int]):
+        counter = 0
+        for i in lastnumber:
+            r = i % 10 
+            
+            if  r != 0 and i % r == 0:
+                counter += 1
+        return counter
+    
+objective = okThirdLast()
+result = objective.DivisibleLastDigit([2, 5, 4, 9, 78, 8])
+print(result)
+ 
+                
+                         
+                
+            
+             
+                
+        
+        
+        
+      
