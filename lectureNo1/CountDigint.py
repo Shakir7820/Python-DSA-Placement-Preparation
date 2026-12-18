@@ -16,7 +16,16 @@ class Solution():
             demonumber //= 10
         return answer
     
-objective = Solution()
-result = objective.CountDigit(265)
-print(result)
-            
+# Given an integer num, count how many digits in the number are even.
+
+class newSolution():
+    def CountEvenNum(self, numbers : int):
+        anslist = 0
+        while numbers > 0:
+            reminder = numbers % 10
+            if reminder % 2 == 0:
+                anslist += 1
+            numbers //= 10
+        return anslist
+
+
